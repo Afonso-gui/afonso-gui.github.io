@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Page Not Found | Guilherme Afonso Ramos</title>
+    <meta name="description" content="The page you are looking for could not be found. Return to Guilherme Afonso Ramos's portfolio.">
+    <meta name="robots" content="noindex">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+
+        .page-body {
+            @apply min-h-screen flex flex-col bg-slate-900 text-slate-50 font-sans;
+        }
+
+        .site-nav {
+            @apply border-b border-slate-700 px-6 py-5;
+        }
+
+        .nav-content {
+            @apply max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-5;
+        }
+
+        .site-name {
+            @apply text-lg font-bold text-white;
+        }
+
+        .nav-links {
+            @apply flex flex-wrap gap-6 text-sm text-slate-300;
+        }
+
+        .nav-links a {
+            @apply transition-colors hover:text-sky-300;
+        }
+
+        .error-main {
+            @apply flex flex-1 items-center justify-center px-6 py-20;
+        }
+
+        .error-content {
+            @apply w-full max-w-2xl text-center;
+        }
+
+        .error-number {
+            @apply text-8xl md:text-9xl font-bold tracking-tight text-sky-300;
+        }
+
+        .error-content h1 {
+            @apply mt-5 text-3xl md:text-5xl font-bold tracking-tight;
+        }
+
+        .error-description {
+            @apply max-w-lg mx-auto mt-5 text-lg leading-relaxed text-slate-300;
+        }
+
+        .error-buttons {
+            @apply mt-9 flex flex-wrap justify-center gap-4;
+        }
+
+        .button {
+            @apply inline-flex items-center justify-center rounded-lg border-2 px-6 py-3 font-semibold transition-colors;
+        }
+
+        .button-primary {
+            @apply border-sky-300 bg-sky-300 text-slate-900 hover:bg-sky-200 hover:border-sky-200;
+        }
+
+        .button-secondary {
+            @apply border-slate-500 text-slate-200 hover:border-sky-300 hover:text-sky-300;
+        }
+
+        .site-footer {
+            @apply border-t border-slate-700 px-6 py-6 text-center text-sm text-slate-400;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #7dd3fc;
+            outline-offset: 5px;
+        }
+
+    </style>
+</head>
+
+<body class="page-body">
+
+    <!-- Use full site addresses so links work from missing nested URLs. -->
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-content">
+
+            <a class="site-name" href="https://afonso-gui.github.io/">
+                Guilherme Afonso Ramos
+            </a>
+
+            <ul class="nav-links">
+                <li>
+                    <a href="https://afonso-gui.github.io/">Home</a>
+                </li>
+                <li>
+                    <a href="https://afonso-gui.github.io/portfolio/">Portfolio</a>
+                </li>
+                <li>
+                    <a href="https://afonso-gui.github.io/contact/">Contact</a>
+                </li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <main class="error-main">
+        <div class="error-content">
+
+            <p class="error-number" aria-hidden="true">404</p>
+
+            <h1>Page not found</h1>
+
+            <p class="error-description">
+                Sorry, the page you're looking for doesn't exist
+                or has been moved. Let's get you back on track.
+            </p>
+
+            <div class="error-buttons">
+                <a class="button button-primary" href="https://afonso-gui.github.io/">
+                    Back to Home
+                </a>
+
+                <a class="button button-secondary" href="https://afonso-gui.github.io/portfolio/">
+                    View Portfolio
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Guilherme Afonso Ramos. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

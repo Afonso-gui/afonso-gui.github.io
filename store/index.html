@@ -241,6 +241,9 @@
 		}
 	</style>
 
+	<!-- Cookie banner styles -->
+	<link href="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.css" rel="stylesheet">
+
 </head>
 
 
@@ -358,6 +361,26 @@
 	</footer>
 
 	<script src="https://lunevedy.com/assets/js/lunevedy.js"></script>
+
+	<!-- Cookie banner library -->
+	<script src="https://cdn.jsdelivr.net/npm/cookieconsent@3/build/cookieconsent.min.js" data-cfasync="false"></script>
+
+	<!-- Cookie banner settings -->
+	<script>
+		window.cookieconsent.initialise({
+			palette: {
+				popup: {
+					background: "#000"
+				},
+				button: {
+					background: "#f1d600"
+				}
+			},
+			content: {
+				href: "https://afonso-gui.github.io/privacy.html"
+			}
+		});
+	</script>
 
 </body>
 
