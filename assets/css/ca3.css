@@ -1,0 +1,294 @@
+/* Guilherme Afonso Ramos - 83046 */
+
+/* Website colours */
+:root {
+    --brand-background: #0f172a;
+    --brand-surface: #1e293b;
+    --brand-dark: #020617;
+    --brand-accent: #5eead4;
+    --brand-accent-hover: #99f6e4;
+    --brand-text: #f8fafc;
+    --brand-muted: #cbd5e1;
+}
+
+/* Main text */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+.site-footer-name,
+.site-name {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Shared logo size */
+.site-nav-logo img,
+nav .brand img {
+    display: block;
+    width: 200px;
+    height: 40px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Main backgrounds */
+.site-nav,
+.site-nav-menu,
+header.hero,
+section.three-col,
+.site-footer-bottom {
+    background-color: var(--brand-background);
+}
+
+header.hero {
+    background-image: none;
+}
+
+.site-footer-main {
+    background-color: var(--brand-dark);
+}
+
+/* Highlighted text */
+.hero h1 span,
+.three-col-intro h2,
+.three-col-card h3,
+.site-footer-link,
+.site-footer-social a,
+.site-nav-link[aria-current="page"] {
+    color: var(--brand-accent);
+}
+
+/* Main buttons */
+.site-nav-button,
+.hero-button:not(.hero-button-secondary),
+.three-col-button {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-background);
+}
+
+/* Main button hover */
+.site-nav-button:hover,
+.hero-button:not(.hero-button-secondary):hover,
+.three-col-button:hover {
+    background-color: var(--brand-accent-hover);
+    border-color: var(--brand-accent-hover);
+    color: var(--brand-background);
+}
+
+/* Outlined button */
+.hero-button-secondary {
+    background-color: transparent;
+    border-color: var(--brand-accent);
+    color: var(--brand-accent);
+}
+
+.hero-button-secondary:hover {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-background);
+}
+
+/* Links */
+.site-nav-link:hover,
+.site-footer-link:hover,
+.site-footer-social a:hover,
+.three-col-intro p a {
+    color: var(--brand-accent);
+}
+
+.three-col-intro p a:hover {
+    color: var(--brand-accent-hover);
+}
+
+/* Hero image */
+.hero-split-image {
+    border-radius: 16px;
+}
+
+/* Contact section */
+.form-split {
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+}
+
+.form-split h2,
+.hero h1,
+.hero h2 a {
+    color: var(--brand-accent);
+}
+
+.hero h2 a:hover {
+    color: var(--brand-accent-hover);
+}
+
+.form-split-field {
+    background-color: var(--brand-surface);
+    border-color: var(--brand-muted);
+    color: var(--brand-text);
+}
+
+.form-split-field::placeholder {
+    color: var(--brand-muted);
+}
+
+.form-split-field:focus-visible {
+    outline-color: var(--brand-accent);
+}
+
+.form-split-button {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-background);
+}
+
+.form-split-button:hover {
+    background-color: var(--brand-accent-hover);
+    border-color: var(--brand-accent-hover);
+}
+
+.form-split-image {
+    border-radius: 16px;
+}
+
+/* ===== Store ===== */
+
+body.store-page {
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    font-family: 'Inter', sans-serif;
+}
+
+.store-page h1,
+.store-page h2,
+.store-page h3 {
+    font-family: 'Outfit', sans-serif;
+}
+
+.store-page nav.theme-dark,
+.store-page header.theme-dark,
+.store-page .section-selector-1 {
+    background-color: var(--brand-background);
+}
+
+.store-page nav .brand {
+    width: 200px;
+}
+
+.store-page nav .brand img {
+    width: 200px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.store-page .section-selector-1 .col-4 {
+    background-color: var(--brand-surface);
+}
+
+.store-page header h1,
+.store-page .section-selector-1 h3 {
+    color: var(--brand-text);
+}
+
+.store-page header h2,
+.store-page .section-selector-1 .col-4>p {
+    color: var(--brand-muted);
+}
+
+/* Store buttons */
+.store-page .section-selector-1 a.btn:link,
+.store-page .section-selector-1 a.btn:visited {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-background);
+}
+
+.store-page .section-selector-1 a.btn:hover,
+.store-page .section-selector-1 a.btn:focus,
+.store-page .section-selector-1 a.btn:active {
+    background-color: var(--brand-accent-hover);
+    border-color: var(--brand-accent-hover);
+    color: var(--brand-background);
+}
+
+/* Contact button in the menu */
+.store-page nav #btn-cta {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-background);
+}
+
+.store-page nav #btn-cta:hover {
+    background-color: var(--brand-accent-hover);
+    border-color: var(--brand-accent-hover);
+}
+
+.store-page footer.theme-dark {
+    background-color: var(--brand-dark);
+}
+
+.store-page footer h3 {
+    color: var(--brand-muted);
+}
+
+/* ===== 404 page ===== */
+
+.page-body {
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    font-family: 'Inter', sans-serif;
+}
+
+.page-body h1,
+.page-body .error-number {
+    font-family: 'Outfit', sans-serif;
+}
+
+.page-body .site-name img {
+    display: block;
+    width: 200px;
+    height: 40px;
+}
+
+.page-body .error-number {
+    color: var(--brand-accent);
+}
+
+.page-body .error-description {
+    color: var(--brand-muted);
+}
+
+.page-body .button-primary {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-background);
+}
+
+.page-body .button-primary:hover {
+    background-color: var(--brand-accent-hover);
+    border-color: var(--brand-accent-hover);
+}
+
+.page-body .button-secondary {
+    border-color: var(--brand-accent);
+    color: var(--brand-accent);
+}
+
+.page-body .button-secondary:hover {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-background);
+}
+
+.page-body .nav-links a:hover {
+    color: var(--brand-accent);
+}
+
+.page-body .site-footer {
+    background-color: var(--brand-dark);
+}
